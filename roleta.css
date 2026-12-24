@@ -1,0 +1,88 @@
+body {
+    font-family: "Black Ops One", system-ui;
+    background-color: rgb(209, 200, 236);
+    color: rgb(45, 16, 54);
+}
+
+.num h2 {
+    color: rgb(45, 16, 54);
+    font-size: 40px;
+    padding: 10px;
+}
+
+.num {
+display: flex;
+    align-items: center; 
+    gap: 16px;
+}
+
+.num input {
+    background-color: rgb(209, 200, 236);
+    border: none;
+    height: 50px;
+    width: 100px;
+    border-radius: 15px;
+     font-family: "Black Ops One", system-ui;
+     color: rgb(45, 16, 54);
+}
+
+
+.botao button {
+    background-color: rgb(107, 7, 51);
+    border: none;
+    height: 70px;
+    width: 170px;
+    border-radius: 20px;
+    font-size: 30px;
+    font-family: "Black Ops One", system-ui;
+    color: rgb(217, 119, 82);
+    cursor: pointer;
+    transition-duration: 0.4s;
+}
+
+.botao {
+    display: flex;
+    align-items: flex-end;
+    height: 30px;
+    justify-content: center
+}
+
+.botao button:hover {
+    background-color: rgb(217, 119, 82);
+    color: rgb(107, 7, 51);
+}
+
+.fundo {
+    background-color: rgb(104, 80, 173);
+    color: rgb(104, 80, 173);
+    padding: 32px;
+    max-width: 1500px;
+    width: 90%;
+    margin: 20px auto;
+    border-radius: 20px;
+}
+
+.resultado {
+    background-color: rgb(209, 200, 236);
+    width: 400px;
+    height: 100px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resultado p {
+    font-size: 30px;
+    font-weight: bold;
+    color: rgb(45, 16, 54); 
+     display: flex;
+    text-align: center;
+}
+
+.botaoresul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     height: 350px;
+}
