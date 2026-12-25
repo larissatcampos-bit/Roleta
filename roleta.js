@@ -39,11 +39,9 @@ let numeroSorteado = numerosDisponiveis[indice];
 
 numerosDisponiveis.splice(indice, 1);
 
-   
     resultado.textContent = numeroSorteado;
-
+    
     console.log(limite);
-
 });
 
 
